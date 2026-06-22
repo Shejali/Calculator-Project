@@ -26,6 +26,7 @@ buttonGrid.addEventListener('click', (e) => {
     }
     return;
   }
+  /*Error message when invalid input given*/
   if (screen.value === "0" || screen.value === "Error") {
     currentInput = clickedValue;
   } else {
